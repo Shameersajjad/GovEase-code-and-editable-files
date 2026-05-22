@@ -1,0 +1,41 @@
+@startuml
+skinparam rectangle {
+    BackgroundColor #E3F2FD
+    BorderColor #1976D2
+    FontColor #000000
+    FontSize 14
+}
+skinparam arrow {
+    Color #1976D2
+    Thickness 2
+}
+
+rectangle "0. Verify Vehicle Status (Haji's Goal)" as Task0
+rectangle "1. Locate Search Portal" as Task1
+rectangle "2. Enter Vehicle Details" as Task2
+rectangle "3. Analyze Status Feedback" as Task3
+
+rectangle "1.1 Open GovEase App" as Task11
+rectangle "1.1.1 Select 'Search as Guest'" as Task111
+
+rectangle "2.1 Identify 'Input Plate Number' Field" as Task21
+rectangle "2.1.1 Type Plate Number (Large Font)" as Task211
+
+rectangle "3.1 View Token Tax Status" as Task31
+rectangle "3.1.1 Recognize Red Indicator (Unpaid)" as Task311
+rectangle "3.1.1.1 Complete 'Sign Up' on Spot" as Task3111
+
+Task0 -- Task1
+Task0 -- Task2
+Task0 -- Task3
+
+Task1 -- Task11
+Task11 -- Task111
+
+Task2 -- Task21
+Task21 -- Task211
+
+Task3 -- Task31
+Task31 -- Task311
+Task311 -- Task3111
+@enduml

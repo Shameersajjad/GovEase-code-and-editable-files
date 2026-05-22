@@ -1,0 +1,41 @@
+@startuml
+skinparam actorStyle awesome
+skinparam PackageBackgroundColor #F0F8FF
+skinparam UseCaseBackgroundColor #E3F2FD
+skinparam UseCaseBorderColor #1976D2
+left to right direction
+
+actor "Registered User" as RU #1976D2
+
+rectangle "GovEase: Member Portal" {
+  (My Dashboard) as (DB)
+  (Manage Vehicles) as (MV)
+  (Initiate Payment) as (IP)
+  (Transaction History) as (TH)
+  
+  (View Specific Vehicle) as (VSV)
+  (Add New Record) as (ANR)
+  (Delete Record) as (DR)
+  
+  (Generate 17-digit PSID) as (GP)
+  (Select Payment Method) as (SPM)
+  
+  RU -- (DB)
+  RU -- (MV)
+  RU -- (IP)
+  RU -- (TH)
+  
+  (MV) ..> (VSV) : <<include>>
+  (MV) ..> (ANR) : <<include>>
+  (MV) ..> (DR) : <<include>>
+  
+  (IP) ..> (GP) : <<include>>
+  (IP) ..> (SPM) : <<include>>
+  
+  (GP) -- (extension points)
+  note right of (GP)
+    Copy to Clipboard
+    Share via SMS
+  end note
+}
+@enduml

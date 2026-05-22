@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>govEase - Screen 11</title>
+    <style> body { font-family: 'Inter', sans-serif; } </style>
+</head>
+<body class="bg-[#e9ecf0] flex justify-center items-center min-h-screen p-4">
+
+    <div class="w-[390px] h-[844px] bg-[#f4f6f8] rounded-[40px] shadow-2xl overflow-hidden flex flex-col justify-between p-6 relative">
+        
+        <div class="flex justify-between items-center w-full mt-2">
+            <div class="w-10 h-10 bg-[#e8ecef] rounded-full flex justify-center items-center cursor-pointer shadow-sm">
+                <svg class="w-4 h-4 text-slate-700" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path></svg>
+            </div>
+            <span class="text-[15px] font-bold text-slate-800 tracking-tight">Receipt Confirmation</span>
+            <div class="w-10 h-10 bg-white rounded-full flex justify-center items-center border border-emerald-100 shadow-sm">
+                <svg class="w-4 h-4 text-[#009653]" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+            </div>
+        </div>
+
+        <div class="text-center my-auto space-y-6 flex flex-col justify-center items-center">
+            <div class="w-24 h-24 bg-[#009653] rounded-full flex justify-center items-center shadow-lg shadow-emerald-600/20">
+                <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" stroke-width="3.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+            </div>
+            <div class="space-y-2">
+                <h2 class="text-[24px] font-black tracking-tight text-slate-900">Well done!</h2>
+                <p class="text-[14px] text-slate-500 font-medium px-4">Payment Successfully Processed and synced with government records.</p>
+            </div>
+
+            <div class="w-full bg-white rounded-2xl p-5 text-left border border-slate-200/60 shadow-sm space-y-3.5">
+                <div class="flex justify-between items-center border-b border-slate-100 pb-2.5">
+                    <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Receipt Ref</span>
+                    <span class="font-mono text-xs font-black text-slate-700 font-bold">#REC-882910</span>
+                </div>
+                <div class="space-y-2.5 text-xs text-slate-500 font-medium">
+                    <div class="flex justify-between"><span class="text-slate-400">Timestamp</span><span>Real-time Sync</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Vehicle</span><span class="font-bold text-slate-800">Honda Civic (LEA-22-1192)</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Settled Amount</span><span class="font-bold text-slate-800">PKR 2,500</span></div>
+                </div>
+            </div>
+
+            <div class="w-full bg-emerald-50/60 border border-emerald-200 rounded-2xl p-4 flex items-center justify-between shadow-sm">
+                <div class="text-left space-y-0.5">
+                    <span class="text-[10px] font-bold text-emerald-700 uppercase tracking-wider block">Excise Database Status</span>
+                    <span class="text-xs font-extrabold text-slate-800">100% CLEAR / TAX VALID</span>
+                </div>
+                <span class="w-2.5 h-2.5 bg-emerald-500 rounded-full animate-pulse shadow-[0_0_8px_#10b981]"></span>
+            </div>
+        </div>
+
+        <div class="space-y-3 mb-2 w-full">
+            <button class="w-full bg-[#009653] hover:bg-emerald-700 text-white font-bold py-4 rounded-2xl transition shadow-md text-[14px] tracking-tight">
+                Return to Garage Dashboard Hub
+            </button>
+            <button class="w-full bg-transparent border-2 border-[#009653] text-[#009653] hover:bg-emerald-50 font-bold py-3.5 rounded-2xl transition text-[14px] tracking-tight">
+                Download Official PDF Receipt Asset
+            </button>
+        </div>
+
+    </div>
+</body>
+</html>

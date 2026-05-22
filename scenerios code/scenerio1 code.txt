@@ -1,0 +1,33 @@
+@startuml
+skinparam rectangle {
+    BackgroundColor #E3F2FD
+    BorderColor #1976D2
+    FontColor #000000
+    FontSize 14
+}
+skinparam arrow {
+    Color #1976D2
+    Thickness 2
+}
+
+rectangle "0. Paying a Fine (Kamran's Goal)" as Task0
+rectangle "1. Check Alert on Dashboard" as Task1
+rectangle "2. Obtain Payment ID" as Task2
+
+rectangle "1.1 Open App via Notification" as Task11
+rectangle "1.1.1 Identify Red Status Indicator" as Task111
+
+rectangle "2.1 Generate 17-digit PSID" as Task21
+rectangle "2.1.1 Copy Code to Clipboard" as Task211
+rectangle "2.1.1.1 Payment Successful" as Task2111
+
+Task0 -- Task1
+Task0 -- Task2
+
+Task1 -- Task11
+Task11 -- Task111
+
+Task2 -- Task21
+Task21 -- Task211
+Task211 -- Task2111
+@enduml

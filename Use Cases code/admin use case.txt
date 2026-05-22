@@ -1,0 +1,30 @@
+@startuml
+skinparam actorStyle awesome
+skinparam PackageBackgroundColor #F0F8FF
+skinparam UseCaseBackgroundColor #E3F2FD
+skinparam UseCaseBorderColor #1976D2
+left to right direction
+
+actor "System Admin" as Admin #1976D2
+
+rectangle "GovEase: Admin Panel" {
+  (User Management) as (UM)
+  (Database Oversight) as (DO)
+  (Security Protocols) as (SP)
+  
+  (Delete User Account) as (DUA)
+  (Flag Fraudulent Activity) as (FFA)
+  (Update Taxation Rates) as (UTR)
+  (Sync with Excise Server) as (SES)
+  
+  Admin -- (UM)
+  Admin -- (DO)
+  Admin -- (SP)
+  
+  (UM) ..> (DUA) : <<include>>
+  (UM) ..> (FFA) : <<include>>
+  
+  (DO) ..> (UTR) : <<include>>
+  (DO) ..> (SES) : <<include>>
+}
+@enduml

@@ -1,0 +1,31 @@
+@startuml
+skinparam rectangle {
+    BackgroundColor #E3F2FD
+    BorderColor #1976D2
+    FontColor #000000
+    FontSize 14
+}
+skinparam arrow {
+    Color #1976D2
+    Thickness 2
+}
+
+rectangle "0. Resolve Alerted Fine (Zoya's Goal)" as Task0
+rectangle "1. Process Notification" as Task1
+rectangle "2. Authorize Payment" as Task2
+
+rectangle "1.1 Tap Push Notification" as Task11
+rectangle "1.1.1 View Specific Violation Details" as Task111
+
+rectangle "2.1 Generate PSID Code" as Task21
+rectangle "2.1.1 Verify Payment Confirmation" as Task211
+
+Task0 -- Task1
+Task0 -- Task2
+
+Task1 -- Task11
+Task11 -- Task111
+
+Task2 -- Task21
+Task21 -- Task211
+@enduml

@@ -1,0 +1,31 @@
+@startuml
+skinparam actorStyle awesome
+skinparam PackageBackgroundColor #F0F8FF
+skinparam UseCaseBackgroundColor #E3F2FD
+skinparam UseCaseBorderColor #1976D2
+left to right direction
+
+actor "Unregistered User" as UU #1976D2
+
+rectangle "GovEase: Guest Access" {
+  (Search Portal) as (SP)
+  (Verification Result) as (VR)
+  (Access Membership) as (AM)
+  
+  (Input Plate Number) as (IPN)
+  (View Tax Validity) as (VTV)
+  (View Fine Details) as (VFD)
+  (Sign Up / Login) as (SL)
+
+  UU -- (SP)
+  UU -- (AM)
+  
+  (SP) ..> (IPN) : <<include>>
+  (SP) ..> (VR) : <<include>>
+  
+  (VR) ..> (VTV) : <<include>>
+  (VR) ..> (VFD) : <<include>>
+  
+  (AM) ..> (SL) : <<include>>
+}
+@enduml
